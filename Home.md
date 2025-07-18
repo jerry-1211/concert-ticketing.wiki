@@ -1,3 +1,1 @@
-``Welcome to the concert-ticketing wiki!
-
-ㅁㄴㄹㅁㄴㅇㄹㅁㄴㅇㄹ
+위키 시작 ! 
