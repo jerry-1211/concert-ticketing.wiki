@@ -1,1 +1,1 @@
-### [1. 대량의 메모리 누수 트러블 슈팅 ](https://github.com/jerry-1211/concert-ticketing/wiki/%EB%8C%80%EB%9F%89%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%88%84%EC%88%98-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+### [1. 대량의 메모리 누수 발생 ](https://github.com/jerry-1211/concert-ticketing/wiki/%EB%8C%80%EB%9F%89%EC%9D%98-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%88%84%EC%88%98-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
