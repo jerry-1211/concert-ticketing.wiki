@@ -104,7 +104,7 @@ Off heap (JVM 외부)
 
 > [!IMPORTANT]
 > ## 3. 문제 해결
-> [**async-profiler 추적 (문제 해결 링크)**](https://github.com/jerry-1211/concert-ticketing/wiki/1%E2%80%907.-async%E2%80%90profiler-%EC%B6%94%EC%A0%81)
+> [**async-profiler 추적 (문제 해결 링크)**](https://github.com/jerry-1211/concert-ticketing/wiki/%5BTroubleshooting%5D-1%E2%80%907.-async%E2%80%90profiler-%EC%B6%94%EC%A0%81)
 
 
 ### 환경 불일치 (아키텍처 불일치)
@@ -132,40 +132,40 @@ Off heap (JVM 외부)
 > 📎 **(링크를 누르시면 구체적인 트러블 슈팅 과정들을 볼 수 있습니다)**
 
 
-### [4-1. Native Memory & FD 소켓 누수 추적](https://github.com/jerry-1211/concert-ticketing/wiki/1%E2%80%901.-Native-Memory-&-FD-%EC%86%8C%EC%BC%93-%EB%88%84%EC%88%98-%EC%B6%94%EC%A0%81)
+### [4-1. Native Memory & FD 소켓 누수 추적](https://github.com/jerry-1211/concert-ticketing/wiki/%5BTroubleshooting%5D-1%E2%80%901.-Native-Memory-&-FD-%EC%86%8C%EC%BC%93-%EB%88%84%EC%88%98-%EC%B6%94%EC%A0%81)
 - jcmd 도구로 Native Memory Tracking을 통한 메모리 누수 분석
 - Direct Memory 누수 여부 확인
 - 메모리 누수가 발생하는 세그먼트를 통해 FD 소켓 누수 추측 및 검증
 <br>
 
-### [4-2. Execution (Interpreter, C1/C2 Complier, GraalVM)](https://github.com/jerry-1211/concert-ticketing/wiki/1%E2%80%902.--Execution-(Interpreter,-C1-C2-Complier,-GraalVM))
+### [4-2. Execution (Interpreter, C1/C2 Complier, GraalVM)](https://github.com/jerry-1211/concert-ticketing/wiki/%5BTroubleshooting%5D-1%E2%80%902.--Execution-(Interpreter,-C1-C2-Complier,-GraalVM))
 - CodeCache 누수 확인 및 분석
 - JVM의 Execution 옵션 튜닝 및 부하 테스트
 - GraalVM을 활용한 부하 테스트
 <br>
 
-### [4-3. 자바 네이티브 메모리 튜닝](https://github.com/jerry-1211/concert-ticketing/wiki/1%E2%80%903.-%EC%9E%90%EB%B0%94-%EB%84%A4%EC%9D%B4%ED%8B%B0%EB%B8%8C-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%8A%9C%EB%8B%9D)
+### [4-3. 자바 네이티브 메모리 튜닝](https://github.com/jerry-1211/concert-ticketing/wiki/%5BTroubleshooting%5D-1%E2%80%903.-Java-%EB%84%A4%EC%9D%B4%ED%8B%B0%EB%B8%8C-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%8A%9C%EB%8B%9D)
 - 메모리 할당자를 jemalloc로 변경
 - 메모리 할당자를 TCmalloc로 변경
 <br>
 
-### [4-4. JVM 튜닝 및 JVM 구현체 변경](https://github.com/jerry-1211/concert-ticketing/wiki/1%E2%80%904.-JVM-%ED%8A%9C%EB%8B%9D-%EB%B0%8F-JVM-%EA%B5%AC%ED%98%84%EC%B2%B4-%EB%B3%80%EA%B2%BD)
+### [4-4. JVM 튜닝 및 JVM 구현체 변경](https://github.com/jerry-1211/concert-ticketing/wiki/%5BTroubleshooting%5D-1%E2%80%904.-JVM-%ED%8A%9C%EB%8B%9D-%EB%B0%8F-JVM-%EA%B5%AC%ED%98%84%EC%B2%B4-%EB%B3%80%EA%B2%BD)
 - 메모리 누수에 영향을 줄 수 있는 JVM 옵션들 튜닝
 - JVM 구현체를 HotSpot에서 OpenJ9로 변경 및 테스트
 <br>
 
-### [4-5. Code Level 에서 시도](https://github.com/jerry-1211/concert-ticketing/wiki/1%E2%80%905.-Code-Level-%EC%97%90%EC%84%9C-%EC%8B%9C%EB%8F%84)
+### [4-5. Code Level 에서 시도](https://github.com/jerry-1211/concert-ticketing/wiki/%5BTroubleshooting%5D-1%E2%80%905.-Code-Level-%EC%97%90%EC%84%9C-%EC%8B%9C%EB%8F%84)
 - 메모리 누수의 원인을 Netty 프레임워크로 추측
 - Netty를 사용하는 라이브러리를 추적하여 코드 개선
     - 싱글톤 패턴 적용
 <br>
 
-### [4-6. jemalloc 프로파일링 & strace 추적](https://github.com/jerry-1211/concert-ticketing/wiki/1%E2%80%906.-jemalloc-%ED%94%84%EB%A1%9C%ED%8C%8C%EC%9D%BC%EB%A7%81-&-strace-%EC%B6%94%EC%A0%81)
+### [4-6. jemalloc 프로파일링 & strace 추적](https://github.com/jerry-1211/concert-ticketing/wiki/%5BTroubleshooting%5D-1%E2%80%906.-jemalloc-%ED%94%84%EB%A1%9C%ED%8C%8C%EC%9D%BC%EB%A7%81-&-strace-%EC%B6%94%EC%A0%81)
 - jemalloc 프로파일링으로 할당된 메모리 분석 (JVM 메모리 요청)
 - stace를 활용한 OS 레벨 메모리 할당 추적
 <br>
 
-### [**4-7. async-profiler 추적 (문제 해결)**](https://github.com/jerry-1211/concert-ticketing/wiki/1%E2%80%907.-async%E2%80%90profiler-%EC%B6%94%EC%A0%81)
+### [**4-7. async-profiler 추적 (문제 해결)**](https://github.com/jerry-1211/concert-ticketing/wiki/%5BTroubleshooting%5D-1%E2%80%907.-async%E2%80%90profiler-%EC%B6%94%EC%A0%81)
 - mmap 시스템 콜 추적
 - CPU 프로파일링으로 메모리 누수 지점 특정
 <br>
