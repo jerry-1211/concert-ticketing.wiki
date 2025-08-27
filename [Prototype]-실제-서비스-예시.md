@@ -1,7 +1,7 @@
 ### 1. **로그인**
 <img width="700" height="341" alt="스크린샷 2025-08-26 오후 2 35 24" src="https://github.com/user-attachments/assets/41f6d44e-7605-4e92-b62b-e84e13096f1c" />
 
-- Google 계정을 통해 로그인인 한다. 
+- Google 계정을 통해 로그인 한다. 
 <br>
 <br>
 
