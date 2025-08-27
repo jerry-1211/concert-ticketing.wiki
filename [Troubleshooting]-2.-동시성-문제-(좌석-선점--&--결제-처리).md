@@ -103,7 +103,7 @@ List<ConcertSeat> findByConcertIdAndSeatIdIn(Long concertIds, List<Long> seatIds
 
 결제가 먼저 승인되고, 그 후 결제 서버(토스)에서 웹훅으로 결제 관련 정보들을 받아 결제 완료하는 로직이다.<br>
 
-하지만 <u>결제 처리 과정에서 결제 승인과 확인의 경쟁 상태로 인해 Dirty Write 현상 발생 했다.</u>
+하지만 <u>결제 처리 과정에서 결제 승인과 확인의 경쟁 상태로 인해 Dirty Write 현상이 발생 했다.</u>
 
 > 아직 커밋되지 않은 데이터를 다른 트랜잭션이 덮어쓰는 문제
 
