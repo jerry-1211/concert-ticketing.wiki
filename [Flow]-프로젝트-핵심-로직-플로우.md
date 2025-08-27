@@ -4,9 +4,9 @@
 ---
 
 ## 2. 예약 플로우 
-<img width="1000" height="800" alt="image" src="https://github.com/user-attachments/assets/178cc594-a556-430b-a68a-f6552530544e" />
+<img width="900" height="742" alt="결제예약" src="https://github.com/user-attachments/assets/9eaefdc5-230e-446f-9333-5b170c654e9e" />
 
 ---
 
 ## 3. 결제 플로우 
-<img width="1300" height="1200" alt="image" src="https://github.com/user-attachments/assets/41d421a3-412c-4549-a293-81f0c5119205" />
+<img width="900" height="1000"  alt="image" src="https://github.com/user-attachments/assets/41d421a3-412c-4549-a293-81f0c5119205" />
