@@ -120,7 +120,7 @@ Off heap (JVM 외부)
 컴파일이 끝난 후, JIT 컴파일러는 OS에 메모리 반납을 요청하지만, Rossetta라는 환경을 거치면서 x86_64 명령어가 무시되어 메모리 누수가 발생하는 것이다.<br>
 
 이로 인해 메모리 누수가 대량으로 발생했던 것이다. <br>
-문제 해결은 Docker의 플랫폼을 `linux/amd64` 에서 `linux/amd64`로 바꿔주어 해결했다.  (Host OS가 애플 M칩 기준)
+문제 해결은 Docker의 플랫폼을 `linux/amd64` 에서 `linux/arm64`로 바꿔주어 해결했다.  (Host OS가 애플 M칩 기준)
 
 
 <br>
