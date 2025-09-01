@@ -6,7 +6,7 @@
 <br>
 
 ### 2. **콘서트 생성 및 선택**
-<img width="500" height="703" alt="스크린샷 2025-09-01 오후 7 22 58" src="https://github.com/user-attachments/assets/8ca6dd7c-0fd9-454a-a0bc-ad76527185b5" />
+<img width="400" height="603" alt="스크린샷 2025-09-01 오후 7 22 58" src="https://github.com/user-attachments/assets/8ca6dd7c-0fd9-454a-a0bc-ad76527185b5" />
 
 - 메인 화면에서 원하는 콘서트를 생성할 수 있다.
 
