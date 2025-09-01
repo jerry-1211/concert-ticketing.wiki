@@ -31,7 +31,14 @@
 <br>
 <br>
 
-### 5. **예약 확인**
-<img width="710" height="207" alt="스크린샷 2025-08-26 오후 2 53 54" src="https://github.com/user-attachments/assets/0cefab72-33a0-45cb-86ff-b5ae41ef179f" />
+### 5. **마이페이지**
+<img width="562" height="500" alt="스크린샷 2025-09-01 오후 6 46 08" src="https://github.com/user-attachments/assets/6df79323-9196-4b3f-be75-a1ef4919e166" />
 
 - 결제가 완료되면 '마이페이지'에서 예약 내역을 확인이 가능하다. 
+
+<br>
+<br>
+
+### 6. **예약 확인**
+<img width="710" height="207" alt="스크린샷 2025-08-26 오후 2 53 54" src="https://github.com/user-attachments/assets/0cefab72-33a0-45cb-86ff-b5ae41ef179f" />
+
