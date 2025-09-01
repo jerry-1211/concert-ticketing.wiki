@@ -136,7 +136,7 @@ server:
 <img width="801" height="244" alt="image" src="https://github.com/user-attachments/assets/7e338316-4247-4b1c-bf64-0ac1c0375397" />
 
 
-수백개의 스레드 중 한개의 Call Stack으로, 대부분 TIMED_WAITING 상태이다.<br>
+위 그림은 수백개의 스레드 중 한개의 Call Stack을 나타내는 것으로, 대부분 TIMED_WAITING 상태이다.<br>
 Call Stack들을 확인해보면 TaskQueue가 비워져있어 대기하고 있는 상태이다.
 
 이를 정리해보면, <u>일하지 않고 대기중인 스레드들이 많기때문에 스레드의 문제라고는 볼 수 없다.</u><br>
