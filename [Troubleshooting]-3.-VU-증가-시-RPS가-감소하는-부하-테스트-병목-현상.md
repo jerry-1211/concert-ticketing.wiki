@@ -14,7 +14,7 @@
 <br>
 
 > [!IMPORTANT]
-> ### [문제1] 부하 테스트로 Application 또는 MySQL의 리소스(CPU, Memory)에서 병목 현상을 찾으려 했지만,<br>
+> ### [문제1] 부하 테스트로 Application 또는 MySQL의 리소스(CPU, Memory)에서 병목 현상을 찾으려 했지만,
 > ### 부하가 발생하지 않는다.
 
 - MySQL CPU 사용량 
