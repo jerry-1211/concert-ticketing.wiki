@@ -32,7 +32,7 @@
 <br>
 
 ### 5. **마이페이지**
-<img width="552" height="450" alt="스크린샷 2025-09-01 오후 6 46 08" src="https://github.com/user-attachments/assets/6df79323-9196-4b3f-be75-a1ef4919e166" />
+<img width="452" height="600" alt="스크린샷 2025-09-01 오후 6 46 08" src="https://github.com/user-attachments/assets/6df79323-9196-4b3f-be75-a1ef4919e166" />
 
 - 결제가 완료되면 '마이페이지'에서 예약 내역을 확인이 가능하다. 
 
