@@ -208,6 +208,8 @@ FOR UPDATE;
 . . . 
 ```
 <br>
+seat_id가 concert_id 보다 더 높은 카디널리티를 갖고 있기 때문에, 복합 인덱스의 순서를 seat_id로 먼저 두었다.
+<br>
 
 ### 복합 인덱스 적용 전 
 <img width="800" height="220" alt="image" src="https://github.com/user-attachments/assets/a597df40-74ad-45c0-aa81-9220a21ea3fc" />
