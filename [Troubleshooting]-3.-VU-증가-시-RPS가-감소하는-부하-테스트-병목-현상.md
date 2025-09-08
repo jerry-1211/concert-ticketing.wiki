@@ -203,7 +203,7 @@ FOR UPDATE;
 ```java
 @Entity
 @Table(indexes = {
-        @Index(name = "idx_concert_seat_primary", columnList = "concert_id,seat_id")
+        @Index(name = "idx_concert_seat_primary", columnList = "seat_id,concert_id")
 })
 . . . 
 ```
